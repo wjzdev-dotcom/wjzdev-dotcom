@@ -1,16 +1,24 @@
-## Hi there 👋
+## 👋 I'm JZ WANG
 
-<!--
-**wjzdev-dotcom/wjzdev-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Major | Mathematics Minor** Focusing on high-performance computing, distributed systems, and the intersection of discrete math and software engineering.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Languages:** Java, Python, C++, SQL, LaTeX
+- **Backend/Infra:** Spring Boot, Docker, Redis, PostgreSQL
+- **Mathematics:** Discrete Math, Linear Algebra, Probability & Statistics
+- **Methodology:** Agile, CI/CD, Test-Driven Development (TDD)
+
+### 📊 Engineering Stats & Interests
+- ⚙️ **Current Focus:** Optimizing system latency and data consistency.
+- 📐 **Math in CS:** Implementing graph theory algorithms and formal verification.
+- 🚀 **Goals:** Scalable architecture and high-density, multi-threaded task execution.
+
+### 📬 Contact & Links
+- **Email:** wjz.dev@gmail.com
+- **Location:** Tacoma, WA
+- **TimeZone:** GMT-8 (PST)
+
+---
+![JZ's GitHub stats](https://github-readme-stats.vercel.app/api?username=wjzdev-dotcom&show_icons=true&theme=dark)
