@@ -1,24 +1,23 @@
-## 👋 I'm JZ WANG
+# 🧪 JZ's Lab & Playground
 
-**Computer Science Major | Mathematics Minor** Focusing on high-performance computing, distributed systems, and the intersection of discrete math and software engineering.
+> CS Student | Linux User | Redstone Engineer
+> Powered by Coffee ☕ and an RTX 5070 🚀
 
----
+## 🚧 What is this?
+This is my personal sandbox for experimenting with code. I'm currently exploring **AI/Deep Learning** and **System Automation**. 
 
-### 🛠 Tech Stack
-- **Languages:** Java, Python, C++, SQL, LaTeX
-- **Backend/Infra:** Spring Boot, Docker, Redis, PostgreSQL
-- **Mathematics:** Discrete Math, Linear Algebra, Probability & Statistics
-- **Methodology:** Agile, CI/CD, Test-Driven Development (TDD)
+I run everything on **Native Ubuntu** because I like total control over my hardware.
 
-### 📊 Engineering Stats & Interests
-- ⚙️ **Current Focus:** Optimizing system latency and data consistency.
-- 📐 **Math in CS:** Implementing graph theory algorithms and formal verification.
-- 🚀 **Goals:** Scalable architecture and high-density, multi-threaded task execution.
+## 🛠️ Tech Stack
+* **OS:** Ubuntu 22.04 LTS (Native)
+* **Language:** Python 3.9+, C++
+* **AI Core:** PyTorch, CUDA 12.x
+* **Hardware:** Ryzen 7900X + RTX 5070
 
-### 📬 Contact & Links
-- **Email:** wjz.dev@gmail.com
-- **Location:** Tacoma, WA
-- **TimeZone:** GMT-8 (PST)
+## 🎮 Fun Fact / Side Quest
+I built a **functional CPU in Minecraft** using only Redstone! 
+* **Specs:** Custom Architecture (Logic Gates)
+* **Capabilities:** Can perform basic Arithmetic (Addition/Subtraction)
+* **Status:** It works! (And I'm super proud of it)
 
----
-![JZ's GitHub stats](https://github-readme-stats.vercel.app/api?username=wjzdev-dotcom&show_icons=true&theme=dark)
+Building an ALU block-by-block taught me more about computer architecture than any textbook.
